@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaPaperPlane } from "react-icons/fa";
+import { FaEnvelope, FaMapMarkerAlt, FaPaperPlane } from "react-icons/fa";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -151,21 +151,6 @@ const Contact = () => {
                   className="text-sm sm:text-base font-bold text-gray-900 hover:text-orange-600 transition-colors break-all"
                 >
                   kashyapshivanshu63@gmail.com
-                </a>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl p-6 border border-orange-200/70 shadow-sm flex items-start gap-4">
-              <div className="w-11 h-11 rounded-2xl bg-orange-500/10 border border-orange-200 flex items-center justify-center text-orange-600 shrink-0">
-                <FaPhoneAlt size={18} />
-              </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-gray-500">Phone</p>
-                <a
-                  href="tel:+917017592590"
-                  className="text-sm sm:text-base font-bold text-gray-900 hover:text-orange-600 transition-colors"
-                >
-                  +91 7017592590
                 </a>
               </div>
             </div>
