@@ -64,6 +64,8 @@ html {
 /* Smooth scrolling for anchor links */
 html {
 	scroll-behavior: smooth;
+	scroll-padding-top: 5rem;
+	overflow-x: clip;
 }
 
 /* Account for fixed header height */

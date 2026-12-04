@@ -32,7 +32,7 @@ function App() {
     <section id="experience">
       <Experience />
     </section>
-     <section id="github" className='hidden lg:block'>
+     <section id="github">
       <Git />
     </section>
      <section id="projects">
@@ -41,12 +41,10 @@ function App() {
      <section id="achivements">
       <Achivements/>
     </section>
-    {/* <section id="contact">
-      <Contact />
-    </section> */}
     <section id="contact">
-    <Footer />
-    </section> 
+      <Contact />
+    </section>
+    <Footer /> 
     </>
   )
 }
