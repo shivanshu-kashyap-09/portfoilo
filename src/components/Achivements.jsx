@@ -11,8 +11,6 @@ import leetcode50 from "../assets/achivements/leetcode50.png";
 import leetcode100 from "../assets/achivements/leetcode100.png";
 import leetcode200 from "../assets/achivements/leetcode200.png";
 import leetcode2025 from "../assets/achivements/leetcode2025.png";
-import github_profile from "../assets/github/github-profile.png";
-import github_streak from "../assets/github/github-steak.png";
 
 const Achivements = () => {
   const [filter, setFilter] = useState("All");
@@ -28,8 +26,8 @@ const Achivements = () => {
     { name: "100 Days Badge", org: "Leetcode", time: "April 2025", category: "LeetCode", img: leetcode100 },
     { name: "200 Days Badge", org: "Leetcode", time: "July 2025", category: "LeetCode", img: leetcode200 },
     { name: "Annual Badge 2025", org: "Leetcode", time: "October 2025", category: "LeetCode", img: leetcode2025 },
-    { name: "GitHub Profile & Repositories", org: "GitHub", time: "2025 - Present", category: "GitHub", img: github_profile },
-    { name: "GitHub Contribution Streak", org: "GitHub", time: "2025 - Present", category: "GitHub", img: github_streak },
+    { name: "GitHub Contributions & Stats", org: "GitHub", time: "2025 - Present", category: "GitHub", img: "https://github-readme-stats.vercel.app/api?username=shivanshu-kashyap-09&show_icons=true&theme=default&hide_border=true&bg_color=111827&title_color=f97316&icon_color=f97316&text_color=e5e7eb" },
+    { name: "GitHub Streak & Activity", org: "GitHub", time: "2025 - Present", category: "GitHub", img: "https://github-readme-streak-stats.herokuapp.com/?user=shivanshu-kashyap-09&theme=tokyonight&hide_border=true&background=111827" },
   ];
 
   const filtered = filter === "All"
@@ -84,7 +82,7 @@ const Achivements = () => {
                 key={achiv.name}
                 className="group relative h-64 sm:h-72 w-full rounded-3xl overflow-hidden shadow-md border border-orange-200/60 bg-gray-900 cursor-pointer"
               >
-                {/* Background Image */}
+                {/* Background Image / Card preview */}
                 <img
                   src={achiv.img}
                   alt={achiv.name}
