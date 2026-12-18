@@ -87,8 +87,8 @@ const Achivements = () => {
                   className="absolute inset-0 h-full w-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
                 />
 
-                {/* Light black overlay */}
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/75 transition-colors duration-500" />
+                {/* Light constant black overlay */}
+                <div className="absolute inset-0 bg-black/40" />
 
                 {/* Bottom title (default view) */}
                 <div className="absolute inset-x-0 bottom-0 p-5 z-10 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex flex-col justify-end transform transition-transform duration-300">
@@ -107,7 +107,7 @@ const Achivements = () => {
                 </div>
 
                 {/* Hover Details overlay */}
-                <div className="absolute inset-0 p-6 z-20 flex flex-col justify-center items-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/80 backdrop-blur-xs">
+                <div className="absolute inset-0 p-6 z-20 flex flex-col justify-center items-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 backdrop-blur-xs">
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-orange-500 text-white text-xs font-semibold mb-3 shadow-md">
                     <FaCalendarAlt className="text-xs" />
                     {achiv.time}
