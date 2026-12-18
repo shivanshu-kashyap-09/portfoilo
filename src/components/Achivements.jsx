@@ -110,7 +110,7 @@ const Achivements = () => {
           className="pb-12 achievements-swiper"
         >
           {filtered.map((achiv) => (
-            <SwiperSlide key={achiv.name} className="h-auto">
+            <SwiperSlide key={achiv.name} className="h-full flex flex-col">
               <article className="group bg-white border border-orange-200/70 rounded-3xl p-4 sm:p-5 shadow-sm hover:shadow-xl hover:border-orange-400 transition-all duration-300 flex flex-col h-full">
                 <div className="bg-[#faf7f2] rounded-2xl h-44 sm:h-48 w-full overflow-hidden p-3 flex items-center justify-center mb-4 border border-orange-100">
                   <img
@@ -151,7 +151,7 @@ const Achivements = () => {
       <style dangerouslySetInnerHTML={{ __html: `
         .achievements-swiper { padding-bottom: 48px !important; }
         .achievements-swiper .swiper-wrapper { align-items: stretch; }
-        .achievements-swiper .swiper-slide { height: auto; display: flex; }
+        .achievements-swiper .swiper-slide { height: auto; display: flex; width: 100% !important; flex-shrink: 0; }
         .achievements-swiper .swiper-pagination { bottom: 4px !important; }
         .achievements-swiper .swiper-pagination-bullet { background: #d6c7b2 !important; opacity: 1; }
         .achievements-swiper .swiper-pagination-bullet-active { background: #f97316 !important; }
