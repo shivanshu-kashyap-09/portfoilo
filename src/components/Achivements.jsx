@@ -1,10 +1,6 @@
-import React, { useRef, useState } from "react";
-import { motion } from "framer-motion";
-import { FaAward, FaCalendarAlt, FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination } from "swiper/modules";
-import "swiper/css";
-import "swiper/css/pagination";
+import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { FaAward, FaCalendarAlt } from "react-icons/fa";
 
 import hackathon5 from "../assets/achivements/hackathon5.jpg";
 import java from "../assets/achivements/java-basic.png";
@@ -18,7 +14,6 @@ import leetcode2025 from "../assets/achivements/leetcode2025.png";
 
 const Achivements = () => {
   const [filter, setFilter] = useState("All");
-  const swiperRef = useRef(null);
 
   const achivements = [
     { name: "Hackathon 2025", org: "COER University", time: "October 2025", category: "Certificates", img: hackathon5 },
@@ -67,95 +62,69 @@ const Achivements = () => {
                 </button>
               ))}
             </div>
-
-            <div className="flex items-center gap-2">
-              <button
-                onClick={() => swiperRef.current?.slidePrev()}
-                aria-label="Previous achievement"
-                className="w-10 h-10 rounded-full bg-white border border-orange-200 text-gray-700 hover:bg-orange-500 hover:text-white hover:border-orange-500 shadow-sm flex items-center justify-center transition-colors cursor-pointer"
-              >
-                <FaArrowLeft size={14} />
-              </button>
-              <button
-                onClick={() => swiperRef.current?.slideNext()}
-                aria-label="Next achievement"
-                className="w-10 h-10 rounded-full bg-white border border-orange-200 text-gray-700 hover:bg-orange-500 hover:text-white hover:border-orange-500 shadow-sm flex items-center justify-center transition-colors cursor-pointer"
-              >
-                <FaArrowRight size={14} />
-              </button>
-            </div>
           </div>
         </div>
 
-        <Swiper
-          key={filter}
-          onSwiper={(swiper) => {
-            swiperRef.current = swiper;
-          }}
-          modules={[Autoplay, Pagination]}
-          spaceBetween={24}
-          slidesPerView={1}
-          loop={filtered.length > 4}
-          autoplay={{
-            delay: 2800,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: true,
-          }}
-          pagination={{ clickable: true }}
-          breakpoints={{
-            0: { slidesPerView: 1, spaceBetween: 16 },
-            640: { slidesPerView: 2, spaceBetween: 20 },
-            1024: { slidesPerView: 4, spaceBetween: 20 },
-          }}
-          className="pb-12 achievements-swiper"
+        <motion.div 
+          layout
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
         >
-          {filtered.map((achiv) => (
-            <SwiperSlide key={achiv.name} className="h-full flex flex-col">
-              <article className="group bg-white border border-orange-200/70 rounded-3xl p-4 sm:p-5 shadow-sm hover:shadow-xl hover:border-orange-400 transition-all duration-300 flex flex-col h-full">
-                <div className="bg-[#faf7f2] rounded-2xl h-44 sm:h-48 w-full overflow-hidden p-3 flex items-center justify-center mb-4 border border-orange-100">
-                  <img
-                    src={achiv.img}
-                    alt={achiv.name}
-                    className="h-full w-full object-contain rounded-xl group-hover:scale-105 transition-transform duration-500"
-                  />
+          <AnimatePresence>
+            {filtered.map((achiv) => (
+              <motion.article
+                layout
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.3 }}
+                key={achiv.name}
+                className="group relative h-64 sm:h-72 w-full rounded-3xl overflow-hidden shadow-md border border-orange-200/60 bg-gray-900 cursor-pointer"
+              >
+                {/* Background Image */}
+                <img
+                  src={achiv.img}
+                  alt={achiv.name}
+                  className="absolute inset-0 h-full w-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
+                />
+
+                {/* Light black overlay */}
+                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/75 transition-colors duration-500" />
+
+                {/* Bottom title (default view) */}
+                <div className="absolute inset-x-0 bottom-0 p-5 z-10 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex flex-col justify-end transform transition-transform duration-300">
+                  <div className="flex items-center gap-2 mb-1.5">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-orange-500/90 text-white text-[10px] font-semibold tracking-wide">
+                      <FaCalendarAlt className="text-[9px]" />
+                      {achiv.time}
+                    </span>
+                    <span className="text-[10px] font-medium text-gray-300 bg-black/40 px-2 py-0.5 rounded-full">
+                      {achiv.category}
+                    </span>
+                  </div>
+                  <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-orange-400 transition-colors leading-snug">
+                    {achiv.name}
+                  </h3>
                 </div>
 
-                <div className="flex flex-col flex-1 justify-between text-left px-1">
-                  <div>
-                    <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-orange-50 text-orange-600 border border-orange-200/80 text-[11px] font-semibold">
-                        <FaCalendarAlt className="text-[10px]" />
-                        {achiv.time}
-                      </span>
-                      <span className="text-[11px] font-medium text-gray-500">
-                        {achiv.category}
-                      </span>
-                    </div>
-
-                    <h3 className="text-lg font-bold text-gray-900 group-hover:text-orange-600 transition-colors">
-                      {achiv.name}
-                    </h3>
-                  </div>
-
-                  <p className="flex items-center gap-1.5 text-sm text-gray-600 font-medium mt-3 pt-3 border-t border-orange-100">
-                    <FaAward className="text-orange-500 shrink-0 text-xs" />
+                {/* Hover Details overlay */}
+                <div className="absolute inset-0 p-6 z-20 flex flex-col justify-center items-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/80 backdrop-blur-xs">
+                  <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-orange-500 text-white text-xs font-semibold mb-3 shadow-md">
+                    <FaCalendarAlt className="text-xs" />
+                    {achiv.time}
+                  </span>
+                  <h3 className="text-lg sm:text-xl font-extrabold text-white mb-2 leading-tight">
+                    {achiv.name}
+                  </h3>
+                  <p className="flex items-center gap-1.5 text-xs sm:text-sm text-orange-200 font-medium bg-white/10 px-3 py-1.5 rounded-full border border-white/10 shadow-sm mt-1">
+                    <FaAward className="text-orange-400 shrink-0" />
                     <span>{achiv.org}</span>
                   </p>
                 </div>
-              </article>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+              </motion.article>
+            ))}
+          </AnimatePresence>
+        </motion.div>
       </div>
-
-      <style dangerouslySetInnerHTML={{ __html: `
-        .achievements-swiper { padding-bottom: 48px !important; }
-        .achievements-swiper .swiper-wrapper { align-items: stretch; }
-        .achievements-swiper .swiper-slide { height: auto; display: flex; width: 100% !important; flex-shrink: 0; }
-        .achievements-swiper .swiper-pagination { bottom: 4px !important; }
-        .achievements-swiper .swiper-pagination-bullet { background: #d6c7b2 !important; opacity: 1; }
-        .achievements-swiper .swiper-pagination-bullet-active { background: #f97316 !important; }
-      `}} />
     </section>
   );
 };
