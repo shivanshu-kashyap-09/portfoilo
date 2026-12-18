@@ -11,6 +11,8 @@ import leetcode50 from "../assets/achivements/leetcode50.png";
 import leetcode100 from "../assets/achivements/leetcode100.png";
 import leetcode200 from "../assets/achivements/leetcode200.png";
 import leetcode2025 from "../assets/achivements/leetcode2025.png";
+import github_profile from "../assets/github/github-profile.png";
+import github_streak from "../assets/github/github-steak.png";
 
 const Achivements = () => {
   const [filter, setFilter] = useState("All");
@@ -26,6 +28,8 @@ const Achivements = () => {
     { name: "100 Days Badge", org: "Leetcode", time: "April 2025", category: "LeetCode", img: leetcode100 },
     { name: "200 Days Badge", org: "Leetcode", time: "July 2025", category: "LeetCode", img: leetcode200 },
     { name: "Annual Badge 2025", org: "Leetcode", time: "October 2025", category: "LeetCode", img: leetcode2025 },
+    { name: "GitHub Profile & Repositories", org: "GitHub", time: "2025 - Present", category: "GitHub", img: github_profile },
+    { name: "GitHub Contribution Streak", org: "GitHub", time: "2025 - Present", category: "GitHub", img: github_streak },
   ];
 
   const filtered = filter === "All"
@@ -48,7 +52,7 @@ const Achivements = () => {
 
           <div className="flex flex-wrap items-center justify-center gap-3">
             <div className="inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-full bg-white border border-orange-200/80 shadow-sm">
-              {["All", "Certificates", "LeetCode"].map((tab) => (
+              {["All", "Certificates", "LeetCode", "GitHub"].map((tab) => (
                 <button
                   key={tab}
                   onClick={() => setFilter(tab)}
