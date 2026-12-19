@@ -40,7 +40,7 @@ const Contact = () => {
   };
 
   return (
-    <section className="bg-[#faf7f2] py-16 sm:py-20 px-4 sm:px-6 text-gray-900">
+    <section className="bg-[#f5efe6] py-16 sm:py-20 px-4 sm:px-6 text-gray-900">
       <ToastContainer />
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12 sm:mb-14">

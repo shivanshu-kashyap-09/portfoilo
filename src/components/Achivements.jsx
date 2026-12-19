@@ -10,6 +10,7 @@ import hackathon4 from "../assets/achivements/hackathon4.jpeg";
 import leetcode50 from "../assets/achivements/leetcode50.png";
 import leetcode100 from "../assets/achivements/leetcode100.png";
 import leetcode200 from "../assets/achivements/leetcode200.png";
+import leetcode365 from "../assets/achivements/leetcode365.jpg";
 import leetcode2025 from "../assets/achivements/leetcode2025.png";
 
 import githubPair from "../assets/achivements/github-pair.png";
@@ -34,6 +35,7 @@ const Achivements = () => {
     { name: "50 Days Badge", org: "Leetcode", time: "February 2025", category: "LeetCode", img: leetcode50 },
     { name: "100 Days Badge", org: "Leetcode", time: "April 2025", category: "LeetCode", img: leetcode100 },
     { name: "200 Days Badge", org: "Leetcode", time: "July 2025", category: "LeetCode", img: leetcode200 },
+    { name: "365 Days Badge", org: "Leetcode", time: "2025", category: "LeetCode", img: leetcode365 },
     { name: "Annual Badge 2025", org: "Leetcode", time: "October 2025", category: "LeetCode", img: leetcode2025 },
   ];
 

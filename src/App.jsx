@@ -11,6 +11,7 @@ import Footer from './components/Footer';
 import Git from './components/Git';
 import Achivements from './components/Achivements';
 import Research from './components/Research';
+import LeetCode from './components/LeetCode';
 import Contact from './components/Contact';
 
 function App() {
@@ -44,6 +45,9 @@ function App() {
     </section>
     <section id="research">
       <Research />
+    </section>
+    <section id="leetcode">
+      <LeetCode />
     </section>
     <section id="contact">
       <Contact />
