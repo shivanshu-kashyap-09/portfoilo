@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { FaGithub, FaExternalLinkAlt, FaFire, FaChartBar, FaMedal } from 'react-icons/fa'
 import github_profile from "../assets/github/github-profile.png"
 import github_streak from "../assets/github/github-steak.png"
+import github_trophies from "../assets/github/github-trophies.png"
 
 const Git = () => {
   const cards = [
@@ -26,7 +27,7 @@ const Git = () => {
       title: "GitHub Trophies & Achievements",
       subtitle: "Badges, Pull Shark & Highlights",
       icon: FaMedal,
-      img: "https://github-profile-trophy.vercel.app/?username=shivanshu-kashyap-09&theme=flat&no-bg=true&margin-w=4&margin-h=4&column=3",
+      img: github_trophies,
       alt: "GitHub Trophies",
       url: "https://github.com/shivanshu-kashyap-09?tab=achievements"
     },
