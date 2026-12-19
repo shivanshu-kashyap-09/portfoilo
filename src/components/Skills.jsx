@@ -138,35 +138,37 @@ const Skills = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: (idx % 3) * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white rounded-3xl p-6 border border-orange-200/70 shadow-sm hover:shadow-xl hover:border-orange-300 transition-all duration-300 flex flex-col"
+              className="bg-white rounded-3xl p-6 border border-gray-100 shadow-[0_4px_20px_-5px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-5px_rgba(249,115,22,0.15)] transition-all duration-500 flex flex-col group"
             >
-              <div className="flex items-center justify-between mb-5 pb-3 border-b border-orange-100">
-                <h3 className="text-lg font-bold text-gray-900">{cat.title}</h3>
-                <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-orange-50 text-orange-600 border border-orange-200/80">
+              <div className="flex items-center justify-between mb-6">
+                <h3 className="text-xl font-bold text-gray-800 tracking-tight">{cat.title}</h3>
+                <span className="text-xs font-bold px-3 py-1 rounded-full bg-orange-50 text-orange-600 border border-orange-100 uppercase tracking-wider">
                   {cat.items.length}
                 </span>
               </div>
 
-              <div className="flex flex-wrap gap-2.5">
+              <div className="grid grid-cols-2 gap-3">
                 {cat.items.map(({ img, icon: Icon, iconColor, label }) => (
                   <div
                     key={label}
-                    className="group flex items-center gap-2 px-3 py-2 rounded-xl bg-[#faf7f2] border border-orange-200/70 hover:border-orange-400 hover:bg-orange-50/70 transition-all duration-200"
+                    className="flex items-center gap-3 p-3 rounded-2xl bg-gray-50/50 border border-gray-100 hover:border-orange-200 hover:bg-white hover:shadow-md transition-all duration-300"
                   >
-                    {img ? (
-                      <img
-                        src={img}
-                        alt={label}
-                        className="w-5 h-5 object-contain rounded-sm group-hover:scale-110 transition-transform duration-200"
-                      />
-                    ) : (
-                      Icon && (
-                        <Icon
-                          className={`w-4 h-4 shrink-0 ${iconColor || "text-orange-500"} group-hover:scale-110 transition-transform duration-200`}
+                    <div className="w-8 h-8 flex items-center justify-center bg-white rounded-xl shadow-sm border border-gray-100">
+                      {img ? (
+                        <img
+                          src={img}
+                          alt={label}
+                          className="w-5 h-5 object-contain"
                         />
-                      )
-                    )}
-                    <span className="text-xs sm:text-sm font-semibold text-gray-800">
+                      ) : (
+                        Icon && (
+                          <Icon
+                            className={`w-5 h-5 ${iconColor || "text-orange-500"}`}
+                          />
+                        )
+                      )}
+                    </div>
+                    <span className="text-sm font-medium text-gray-700 truncate">
                       {label}
                     </span>
                   </div>
