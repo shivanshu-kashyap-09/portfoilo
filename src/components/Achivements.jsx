@@ -12,10 +12,19 @@ import leetcode100 from "../assets/achivements/leetcode100.png";
 import leetcode200 from "../assets/achivements/leetcode200.png";
 import leetcode2025 from "../assets/achivements/leetcode2025.png";
 
+import githubPair from "../assets/achivements/github-pair.png";
+import githubShark from "../assets/achivements/github-shark.png";
+import githubQuickdraw from "../assets/achivements/github-quickdraw.png";
+import githubYolo from "../assets/achivements/github-yolo.png";
+
 const Achivements = () => {
   const [filter, setFilter] = useState("All");
 
   const achivements = [
+    { name: "Pair Extraordinaire", org: "GitHub", time: "March 2025", category: "GitHub", img: githubPair },
+    { name: "Pull Shark (x3)", org: "GitHub", time: "March 2025", category: "GitHub", img: githubShark },
+    { name: "Quickdraw", org: "GitHub", time: "March 2025", category: "GitHub", img: githubQuickdraw },
+    { name: "YOLO", org: "GitHub", time: "March 2025", category: "GitHub", img: githubYolo },
     { name: "Hackathon 2025", org: "COER University", time: "October 2025", category: "Certificates", img: hackathon5 },
     { name: "AI-Machine Learning", org: "Reliance Foundation", time: "May 2025", category: "Certificates", img: ai_ml },
     { name: "Poster Presentation in ML Technology", org: "IIT Roorkee", time: "April 2025", category: "Certificates", img: poster },
@@ -26,8 +35,6 @@ const Achivements = () => {
     { name: "100 Days Badge", org: "Leetcode", time: "April 2025", category: "LeetCode", img: leetcode100 },
     { name: "200 Days Badge", org: "Leetcode", time: "July 2025", category: "LeetCode", img: leetcode200 },
     { name: "Annual Badge 2025", org: "Leetcode", time: "October 2025", category: "LeetCode", img: leetcode2025 },
-    { name: "GitHub Contributions & Stats", org: "GitHub", time: "2025 - Present", category: "GitHub", img: "https://github-readme-stats.vercel.app/api?username=shivanshu-kashyap-09&show_icons=true&theme=default&hide_border=true&bg_color=111827&title_color=f97316&icon_color=f97316&text_color=e5e7eb" },
-    { name: "GitHub Streak & Activity", org: "GitHub", time: "2025 - Present", category: "GitHub", img: "https://github-readme-streak-stats.herokuapp.com/?user=shivanshu-kashyap-09&theme=tokyonight&hide_border=true&background=111827" },
   ];
 
   const filtered = filter === "All"
