@@ -10,6 +10,7 @@ import Projects from './components/Projects';
 import Footer from './components/Footer';
 import Git from './components/Git';
 import Achivements from './components/Achivements';
+import Research from './components/Research';
 import Contact from './components/Contact';
 
 function App() {
@@ -40,6 +41,9 @@ function App() {
     </section>
      <section id="achivements">
       <Achivements/>
+    </section>
+    <section id="research">
+      <Research />
     </section>
     <section id="contact">
       <Contact />

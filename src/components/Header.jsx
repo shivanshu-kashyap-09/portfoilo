@@ -15,6 +15,7 @@ function Header() {
     { href: '#experience', label: 'Experience' },
     { href: '#projects', label: 'Projects' },
     { href: '#achivements', label: 'Achievements' },
+    { href: '#research', label: 'Research' },
     { href: '#contact', label: 'Contact' },
     { href: resumeFile, label: 'Resume', isButton: true },
   ]

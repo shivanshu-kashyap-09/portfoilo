@@ -40,7 +40,7 @@ const Contact = () => {
   };
 
   return (
-    <section className="bg-[#f5efe6] py-16 sm:py-20 px-4 sm:px-6 text-gray-900">
+    <section className="bg-[#faf7f2] py-16 sm:py-20 px-4 sm:px-6 text-gray-900">
       <ToastContainer />
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12 sm:mb-14">
@@ -79,7 +79,7 @@ const Contact = () => {
                   value={formData.firstName}
                   onChange={handleChange}
                   placeholder="First Name"
-                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-[#faf7f2] text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
+                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
                   required
                 />
                 <input
@@ -88,7 +88,7 @@ const Contact = () => {
                   value={formData.lastName}
                   onChange={handleChange}
                   placeholder="Last Name"
-                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-[#faf7f2] text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
+                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
                   required
                 />
               </div>
@@ -100,7 +100,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="Email Address"
-                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-[#faf7f2] text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
+                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
                   required
                 />
                 <input
@@ -109,7 +109,7 @@ const Contact = () => {
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="Phone Number (Optional)"
-                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-[#faf7f2] text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
+                  className="w-full p-3.5 rounded-2xl border border-orange-200/80 bg-white text-gray-900 placeholder-gray-500 focus:outline-none focus:border-orange-500 transition-colors text-sm"
                 />
               </div>
 
